@@ -1,0 +1,1 @@
+Test fixture for verifying GitHub pull request creation in Hello QuickFind recents.
